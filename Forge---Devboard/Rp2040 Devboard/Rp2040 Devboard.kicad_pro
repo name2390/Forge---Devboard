@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "ESP32 Devboard.kicad_pro",
+    "filename": "Rp2040 Devboard.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -660,8 +660,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "ESP32 Devboard.kicad_sch",
-        "name": "ESP32 Devboard",
+        "filename": "Rp2040 Devboard.kicad_sch",
+        "name": "Rp2040 Devboard",
         "uuid": "1ad140c3-ec06-461a-9827-cfe120611c8c"
       }
     ],
