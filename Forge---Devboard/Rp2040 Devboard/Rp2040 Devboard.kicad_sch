@@ -8432,7 +8432,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 83.5152 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -8472,7 +8472,7 @@
 			(uuid "f19f7c5e-8916-4257-b82d-869da3396e3d")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C12")
 					(unit 1)
@@ -8553,7 +8553,7 @@
 			(uuid "a2419bbc-9251-476a-af14-4badc3cb15e1")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C13")
 					(unit 1)
@@ -8631,7 +8631,7 @@
 			(uuid "6428a5d1-bdcd-4fa9-ac66-2a607d489376")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR028")
 					(unit 1)
@@ -8715,9 +8715,87 @@
 			(uuid "1d0ce496-82f1-424a-912c-c97bcb14a7f4")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V1")
+		(at 91.44 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "182b1e35-1af2-41ca-b599-d890a22fd2d9")
+		(property "Reference" "#PWR022"
+			(at 91.44 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+1V1"
+			(at 91.44 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V1\""
+			(at 91.44 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7fc68984-4f7b-4402-9fae-2abe04452742")
+		)
+		(instances
+			(project "Rp2040 Devboard"
+				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -8756,7 +8834,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 92.4052 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -8796,7 +8874,7 @@
 			(uuid "7c3b2758-0f33-4970-929b-311b5c230192")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C10")
 					(unit 1)
@@ -8875,7 +8953,7 @@
 			(uuid "1bd78742-e48d-47f5-ba85-ff53a4f2a22a")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "R4")
 					(unit 1)
@@ -8954,7 +9032,7 @@
 			(uuid "58031a93-6304-4afe-a3fd-27d0ec8d1279")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "R2")
 					(unit 1)
@@ -9032,7 +9110,7 @@
 			(uuid "8df68a07-f552-49a7-90d4-c99a235f87d7")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR07")
 					(unit 1)
@@ -9110,7 +9188,7 @@
 			(uuid "e8239b8a-6166-4ba9-8b0d-d4010f8bb7e9")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR030")
 					(unit 1)
@@ -9188,7 +9266,7 @@
 			(uuid "8df1140f-eeaf-4c89-95cd-16a705d18bd3")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR012")
 					(unit 1)
@@ -9265,7 +9343,7 @@
 			(uuid "17c2b0c0-1a79-4cd7-a9c5-1243d54e17b7")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR02")
 					(unit 1)
@@ -9399,7 +9477,7 @@
 			(uuid "de850634-89da-4a67-be04-579e991d3a42")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "J3")
 					(unit 1)
@@ -9440,7 +9518,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 145.7452 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -9480,7 +9558,7 @@
 			(uuid "2d64254f-8f89-4371-962c-17a2d8174988")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C6")
 					(unit 1)
@@ -9521,7 +9599,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 127.9652 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -9561,7 +9639,7 @@
 			(uuid "b277f8ce-4bde-4376-bb16-3cabd69c7f9d")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C4")
 					(unit 1)
@@ -9639,7 +9717,7 @@
 			(uuid "5a72b5ab-7665-4d7c-b9ca-99a8f85573a1")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR020")
 					(unit 1)
@@ -9718,7 +9796,7 @@
 			(uuid "ea338719-a463-41eb-ab1e-d2a1dc8aded0")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C18")
 					(unit 1)
@@ -9796,7 +9874,7 @@
 			(uuid "cad907ac-d259-4186-8131-8e40b28edd9f")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR027")
 					(unit 1)
@@ -9837,7 +9915,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 110.1852 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -9877,7 +9955,7 @@
 			(uuid "a469e4b2-eb35-49bb-a059-72736eebd59b")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C2")
 					(unit 1)
@@ -9986,7 +10064,7 @@
 			(uuid "ce3d2eac-1d13-4810-80e9-a6fdd550badb")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "Y1")
 					(unit 1)
@@ -10086,7 +10164,7 @@
 			(uuid "4e6e8e0f-1c68-43fa-929d-2a3877e131f4")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "U3")
 					(unit 1)
@@ -10127,7 +10205,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 136.8552 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -10167,7 +10245,7 @@
 			(uuid "9a8454bc-963e-4049-9767-285775502075")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C5")
 					(unit 1)
@@ -10208,7 +10286,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 119.0752 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -10248,7 +10326,7 @@
 			(uuid "7fcae347-49ce-4c4a-9153-2d75ebee3a47")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C3")
 					(unit 1)
@@ -10289,7 +10367,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 101.2952 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -10329,7 +10407,7 @@
 			(uuid "2f592235-cb09-45ef-ab8f-2e98e3c87445")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C1")
 					(unit 1)
@@ -10370,7 +10448,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 163.5252 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -10410,7 +10488,7 @@
 			(uuid "60377155-6668-4227-a8c5-f6850564fd93")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C8")
 					(unit 1)
@@ -10679,7 +10757,7 @@
 			(uuid "60b4b9fa-d9ed-4642-ba38-5b658e4411ac")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "U1")
 					(unit 1)
@@ -10758,87 +10836,9 @@
 			(uuid "67538b68-aba2-40ff-97b8-101cb2b529f8")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 91.44 147.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "57b97d8f-b610-49cc-8cee-54240d2d5cb6")
-		(property "Reference" "#PWR022"
-			(at 91.44 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 91.44 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 91.44 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 91.44 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1182dc4a-b108-4c11-96c8-7a68b2c138c1")
-		)
-		(instances
-			(project "ESP32 Devboard"
-				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
-					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -10914,7 +10914,7 @@
 			(uuid "d7255365-c433-4294-804f-367af4d1a23d")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR016")
 					(unit 1)
@@ -10955,7 +10955,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.1352 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -10995,7 +10995,7 @@
 			(uuid "73b09fb1-f84d-4dd9-9ad6-46814a6e7211")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C9")
 					(unit 1)
@@ -11073,7 +11073,7 @@
 			(uuid "c7de0221-f12a-41f4-b445-c567ea4ea192")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR019")
 					(unit 1)
@@ -11152,7 +11152,7 @@
 			(uuid "69d1dd96-ee20-44d5-9fb4-4089b13a0c50")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C19")
 					(unit 1)
@@ -11230,7 +11230,7 @@
 			(uuid "c703569d-d479-49df-8419-5352a397d46c")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR013")
 					(unit 1)
@@ -11308,7 +11308,7 @@
 			(uuid "5dd34cb9-dcda-4c86-a0fd-e17eaea5c2ca")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR021")
 					(unit 1)
@@ -11391,7 +11391,7 @@
 			(uuid "31b57419-5eca-4768-a6eb-d905fcc5ccff")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "U4")
 					(unit 1)
@@ -11469,7 +11469,7 @@
 			(uuid "0d2db755-7d54-4e4a-bbf1-bf9fe84e953c")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR04")
 					(unit 1)
@@ -11547,7 +11547,7 @@
 			(uuid "1170d928-01cc-4af0-ba92-779dd369db20")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR017")
 					(unit 1)
@@ -11586,7 +11586,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 264.16 154.432 90)
 			(hide yes)
 			(show_name no)
@@ -11626,7 +11626,7 @@
 			(uuid "7c587060-e05c-427c-96fd-3a47247fa52b")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "R9")
 					(unit 1)
@@ -11665,7 +11665,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 261.62 94.488 90)
 			(hide yes)
 			(show_name no)
@@ -11705,7 +11705,7 @@
 			(uuid "a5e08631-2047-4331-8cbf-e49da22481f2")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "R5")
 					(unit 1)
@@ -11783,7 +11783,7 @@
 			(uuid "9ae63b90-ae26-449e-a72f-4e66d1cab674")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR025")
 					(unit 1)
@@ -11861,7 +11861,7 @@
 			(uuid "c9c7abb6-93d7-4dac-a224-48228a998889")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR06")
 					(unit 1)
@@ -11938,7 +11938,7 @@
 			(uuid "f9fe85cf-5c3d-47be-857e-0ddae71a7fec")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR01")
 					(unit 1)
@@ -11979,7 +11979,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 154.6352 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -12019,7 +12019,7 @@
 			(uuid "135e3b12-40ca-43bd-a20d-5b43b136b948")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C7")
 					(unit 1)
@@ -12097,7 +12097,7 @@
 			(uuid "f52b966e-305c-42da-bd0c-e1b2e13afba1")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR05")
 					(unit 1)
@@ -12175,7 +12175,7 @@
 			(uuid "a4a9e48d-a199-4128-abc6-c4bdb03a9e29")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR08")
 					(unit 1)
@@ -12253,7 +12253,7 @@
 			(uuid "dcaa7cc3-3ff1-4dc1-95d3-d21956e75642")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR011")
 					(unit 1)
@@ -12331,7 +12331,7 @@
 			(uuid "aff95f57-409c-4fbb-a017-87732199a0e1")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR015")
 					(unit 1)
@@ -12410,7 +12410,7 @@
 			(uuid "2f0a7b41-2830-458b-b33f-2cba64907a99")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "R7")
 					(unit 1)
@@ -12488,7 +12488,7 @@
 			(uuid "dd304a2b-4e08-4059-a164-06ed69a38fa3")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR026")
 					(unit 1)
@@ -12566,7 +12566,7 @@
 			(uuid "38dff957-3d9b-47f6-a27e-52f5cd55baa9")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR023")
 					(unit 1)
@@ -12648,7 +12648,7 @@
 			(uuid "81901004-0bf2-43ff-af40-d44157246053")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C17")
 					(unit 1)
@@ -12726,7 +12726,7 @@
 			(uuid "f3ab35ac-800a-4905-9834-34fe45b0a908")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR03")
 					(unit 1)
@@ -12804,7 +12804,7 @@
 			(uuid "d3348ef7-3f19-44be-8af6-86de901eebcb")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR014")
 					(unit 1)
@@ -12881,7 +12881,7 @@
 			(uuid "885691e7-ea04-442d-9af9-66e84f054db5")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR029")
 					(unit 1)
@@ -12920,7 +12920,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 246.38 91.7448 0)
 			(hide yes)
 			(show_name no)
@@ -12960,7 +12960,7 @@
 			(uuid "d6e63d26-98bf-4631-bb52-0c3bd95400b2")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C16")
 					(unit 1)
@@ -13085,7 +13085,7 @@
 			(uuid "1fc2ce5a-a17e-49a0-9e79-d07865f48bce")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "J5")
 					(unit 1)
@@ -13204,7 +13204,7 @@
 			(uuid "fdd925a8-f371-4bc8-983b-1e4d4af7e0eb")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "U2")
 					(unit 1)
@@ -13284,7 +13284,7 @@
 			(uuid "4141ae8f-3358-4609-9887-0eba494c72cd")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "SW1")
 					(unit 1)
@@ -13365,7 +13365,7 @@
 			(uuid "eb4568e9-5e04-440f-8b98-869c0ea1ff2c")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "R6")
 					(unit 1)
@@ -13500,7 +13500,7 @@
 			(uuid "82687143-78db-4ca2-9ed9-95f56f854bac")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "J2")
 					(unit 1)
@@ -13578,7 +13578,7 @@
 			(uuid "f46c547d-d141-4d20-a279-72aed59adc3f")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR010")
 					(unit 1)
@@ -13656,7 +13656,7 @@
 			(uuid "cb0615a1-5d36-4819-9145-49b37c127849")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR018")
 					(unit 1)
@@ -13735,7 +13735,7 @@
 			(uuid "9b579faa-7cf3-47e0-81ae-b6ecd15f0c50")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "R3")
 					(unit 1)
@@ -13812,7 +13812,7 @@
 			(uuid "db646081-8fa4-45dd-98cc-b3fda48e18f1")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR09")
 					(unit 1)
@@ -13890,7 +13890,7 @@
 			(uuid "1e171047-8390-4b73-ad2e-23b489940ea9")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "#PWR024")
 					(unit 1)
@@ -13929,7 +13929,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 264.16 146.812 90)
 			(hide yes)
 			(show_name no)
@@ -13969,7 +13969,7 @@
 			(uuid "fbea4327-a654-43e9-981d-c3e1984201e0")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "R8")
 					(unit 1)
@@ -14050,7 +14050,7 @@
 			(uuid "1717f799-39fa-4dfa-b338-afc485a62283")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C14")
 					(unit 1)
@@ -14089,7 +14089,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 246.38 79.0448 0)
 			(hide yes)
 			(show_name no)
@@ -14129,7 +14129,7 @@
 			(uuid "c0246bf1-9e2d-42a1-bea7-2d0c591488c9")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C15")
 					(unit 1)
@@ -14170,7 +14170,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 101.2952 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14210,7 +14210,7 @@
 			(uuid "a97baaf6-ac4e-4b70-b6bb-298a67115e92")
 		)
 		(instances
-			(project "ESP32 Devboard"
+			(project "Rp2040 Devboard"
 				(path "/1ad140c3-ec06-461a-9827-cfe120611c8c"
 					(reference "C11")
 					(unit 1)
